@@ -68,7 +68,7 @@ A handler whose callback cannot be followed is listed by name at the end of the 
 ## Install
 
 ```sh
-npm install -g github:hamzaahmadaslam/capability-diff
+npm install -g @hamzaahmadaslam/capability-diff
 ```
 
 Node 20 or later. One dependency, [php-parser](https://www.npmjs.com/package/php-parser), pinned.

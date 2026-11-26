@@ -1,5 +1,5 @@
 {
-  "name": "capability-diff",
+  "name": "@hamzaahmadaslam/capability-diff",
   "version": "1.0.0",
   "description": "Compares who can run each operation of a WordPress plugin or theme (AJAX and admin-post actions, REST routes, admin pages) in two versions, and reports the changes that let more users in: a removed or lowered capability check, a dropped object ID, a check moved after the write, a route made public, a removed nonce.",
   "type": "module",
@@ -36,9 +36,12 @@
     "type": "git",
     "url": "git+https://github.com/hamzaahmadaslam/capability-diff.git"
   },
-  "homepage": "https://github.com/hamzaahmadaslam/capability-diff#readme",
+  "homepage": "https://hamzaahmadaslam.com/open-source/capability-diff",
   "bugs": {
     "url": "https://github.com/hamzaahmadaslam/capability-diff/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "dependencies": {
     "php-parser": "3.7.0"
